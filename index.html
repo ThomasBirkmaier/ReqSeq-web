@@ -37,6 +37,7 @@
   <nav class="nav" aria-label="Main">
     <a class="keep" href="https://thomasbirkmaier.github.io/ReqSeq/"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path pathLength="1" d="M10 5.5C8.5 4 6 3.5 3 3.5v12c3 0 5.5.5 7 2 1.5-1.5 4-2 7-2v-12c-3 0-5.5.5-7 2zM10 5.5v12"/></svg>Docs</a>
     <a href="https://thomasbirkmaier.github.io/ReqSeq/spec/"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path pathLength="1" d="M5 2.5h7l3.5 3.5v11.5H5z"/><path pathLength="1" d="M7.5 9.5l1.2 1.2 2.3-2.4M7.5 14h5"/></svg>Specification</a>
+    <a href="https://thomasbirkmaier.github.io/ReqSeq-practices/"><svg class="ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path pathLength="1" d="M3 3.5v13M17 3.5v13M3 9.5h14M3 16.5h14"/><path pathLength="1" d="M6 9.5v-4h3v4M11 9.5v-3h2.5v3M6 16.5v-4h2.5v4M10.5 16.5v-4.5h3v4.5"/></svg>Practices</a>
     <a class="keep" href="https://github.com/ThomasBirkmaier/ReqSeq"><svg class="ico gh" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>GitHub</a>
   </nav>
 </header>
@@ -371,17 +372,30 @@
   </div>
 </section>
 
+<section class="wrap" aria-labelledby="h-practices">
+  <div class="cols split practices">
+    <div class="head">
+      <h2 id="h-practices">Rules for how your agent works, ready to take.</h2>
+    </div>
+    <div class="body">
+      <p class="lead">The practices shelf holds ways of working for AI agents in packages by topic and tool, such as neutral text, secrets or code quality. Pick the ones you want and download them as the folder <code>reqseq-practices/</code> of your repository.</p>
+      <p><code>workspace init</code> also writes the skill file <code>following-practices</code>. Before your agent changes the repository, it reads the rules for that step from <code>reqseq-practices/</code>, with your project&rsquo;s own rules taking precedence.</p>
+      <p><a class="textlink" href="https://thomasbirkmaier.github.io/ReqSeq-practices/">Open the practices shelf</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="wrap" aria-labelledby="h-start">
   <div class="cols start">
     <div class="head"><h2 id="h-start">Try it now, in an empty folder.</h2></div>
     <ol>
       <li><span><b>Download the archive for your system, unpack it and put <code>reqseq</code> on your path.</b> <a class="textlink" href="https://thomasbirkmaier.github.io/ReqSeq/how-to/install-reqseq/">Install ReqSeq</a> has the lines for your system. ReqSeq needs <code>git</code> on the path.</span></li>
-      <li><span><b>Create a workspace and connect your agent.</b> <code>workspace init</code> also writes the skill file for your agent; <a class="textlink" href="https://thomasbirkmaier.github.io/ReqSeq/how-to/connect-an-ai-agent/">Connect an AI agent</a> lists the clients.</span></li>
+      <li><span><b>Create a workspace and connect your agent.</b> <code>workspace init</code> also writes the skill files for your agent; <a class="textlink" href="https://thomasbirkmaier.github.io/ReqSeq/how-to/connect-an-ai-agent/">Connect an AI agent</a> lists the clients.</span></li>
       <li><span><b>Tell your agent what you need.</b> For example: “As a sailor, I want to see the wind speed before I leave the harbour.” Or work by hand: <code>reqseq ui</code> opens the web UI.</span></li>
     </ol>
     <div class="sheet" role="group" aria-label="Commands and output">
       <span class="l c">reqseq workspace init . "Weather station"</span>
-      <span class="l">Created workspace Weather station; 6 files written.</span>
+      <span class="l">Created workspace Weather station; 8 files written.</span>
       <span class="l">files:</span>
       <span class="l i">metamodel/<wbr><span class="nb">standard-model.yaml</span></span>
       <span class="l i"><span class="nb">reqseq-workspace.yaml</span></span>
@@ -389,8 +403,11 @@
       <span class="l i">.gitignore</span>
       <span class="l i">.claude/<wbr>skills/<wbr><span class="nb">managing-requirements</span>/<wbr>SKILL.md</span>
       <span class="l i">.agents/<wbr>skills/<wbr><span class="nb">managing-requirements</span>/<wbr>SKILL.md</span>
+      <span class="l i">.claude/<wbr>skills/<wbr><span class="nb">following-practices</span>/<wbr>SKILL.md</span>
+      <span class="l i">.agents/<wbr>skills/<wbr><span class="nb">following-practices</span>/<wbr>SKILL.md</span>
       <span class="l">No problems.</span>
       <span class="l">next:</span>
+      <span class="l i">reqseq metamodel get                              Show metamodel</span>
       <span class="l i">reqseq workspace <span class="nb">connect-agent</span> <span class="nb">--client</span> &lt;client&gt;  Connect AI agent</span>
       <span class="l i">reqseq element create &lt;type&gt; &lt;title&gt;              Create element</span>
       <span class="l gap"></span>
@@ -416,6 +433,7 @@
     <nav aria-label="More">
       <a href="https://thomasbirkmaier.github.io/ReqSeq/">Documentation</a>
       <a href="https://thomasbirkmaier.github.io/ReqSeq/spec/">Specification</a>
+      <a href="https://thomasbirkmaier.github.io/ReqSeq-practices/">Practices shelf</a>
       <a href="https://github.com/ThomasBirkmaier/ReqSeq">GitHub</a>
       <a href="https://github.com/ThomasBirkmaier/ReqSeq/releases/latest">Releases</a>
       <a href="https://github.com/ThomasBirkmaier/ReqSeq/issues">Report a bug</a>

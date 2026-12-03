@@ -325,6 +325,7 @@ section{margin-top:var(--gap)}
 .more dd{margin-top:6px;color:var(--dim);font-size:1rem;line-height:1.55}
 
 /* Own specification */
+.practices .body p+p{margin-top:20px}
 .own{align-items:center}
 .own .head{grid-column:1/span 5}
 .own .head p+p{margin-top:22px}
