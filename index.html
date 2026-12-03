@@ -379,7 +379,7 @@
     </div>
     <div class="body">
       <p class="lead">The practices shelf holds ways of working for AI agents in packages by topic and tool, such as neutral text, secrets or code quality. Pick the ones you want and download them as the folder <code>reqseq-practices/</code> of your repository.</p>
-      <p><code>workspace init</code> also writes the skill file <code>following-practices</code>. Before your agent changes the repository, it reads the rules for that step from <code>reqseq-practices/</code>, with your project&rsquo;s own rules first.</p>
+      <p><code>workspace init</code> also writes the skill file <code>following-practices</code>. Before your agent changes the repository, it reads the rules for that step from <code>reqseq-practices/</code>, with your project&rsquo;s own rules taking precedence.</p>
       <p><a class="textlink" href="https://thomasbirkmaier.github.io/ReqSeq-practices/">Open the practices shelf</a></p>
     </div>
   </div>
@@ -407,6 +407,7 @@
       <span class="l i">.agents/<wbr>skills/<wbr><span class="nb">following-practices</span>/<wbr>SKILL.md</span>
       <span class="l">No problems.</span>
       <span class="l">next:</span>
+      <span class="l i">reqseq metamodel get                              Show metamodel</span>
       <span class="l i">reqseq workspace <span class="nb">connect-agent</span> <span class="nb">--client</span> &lt;client&gt;  Connect AI agent</span>
       <span class="l i">reqseq element create &lt;type&gt; &lt;title&gt;              Create element</span>
       <span class="l gap"></span>
